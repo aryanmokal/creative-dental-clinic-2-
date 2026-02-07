@@ -1,0 +1,8 @@
+{
+  "name": "Creative Dental Clinic Pune",
+  "description": "A high-end, professional dental clinic web application featuring background video loops, AI-powered dental consultations, and comprehensive smile makeover showcases.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
